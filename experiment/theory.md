@@ -1,6 +1,6 @@
 ### Theory
 
-The <strong>Moment Distribution Method is a structural analysis technique used to determine the internal rotations and moments rotations of joints in statically indeterminate beams and frames by iteratively adjusting the moments among the joints of a structure until all joints are unbalanced. This is done by locking joints that aren't already fixed against rotation, balancing the joint, and then distributing the balancing moment among the members that meet at the joint.
+The <strong>Moment Distribution Method</strong> is a structural analysis technique used to determine the internal rotations and moments rotations of joints in statically indeterminate beams and frames by iteratively adjusting the moments among the joints of a structure until all joints are unbalanced. This is done by locking joints that aren't already fixed against rotation, balancing the joint, and then distributing the balancing moment among the members that meet at the joint.
 
 #### Assumptions
 We shall restrict our selves to beams and frames made up of prismatic members only. Analysis is restricted to plane frames and beams only.
