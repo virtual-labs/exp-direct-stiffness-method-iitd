@@ -1,0 +1,9 @@
+
+/home/runner/work/exp-direct-stiffness-method-iitd/exp-direct-stiffness-method-iitd/experiment/simulation/script.js
+   56:38  warning  'field' is defined but never used        no-unused-vars
+  107:24  warning  'stageName' is defined but never used    no-unused-vars
+  214:29  warning  'it' is assigned a value but never used  no-unused-vars
+  214:65  warning  'd' is assigned a value but never used   no-unused-vars
+
+✖ 4 problems (0 errors, 4 warnings)
+
