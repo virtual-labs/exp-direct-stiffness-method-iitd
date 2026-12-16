@@ -1,12 +1,12 @@
 ### Theory
 
-The <strong>Moment Distribution Method</strong> is a structural analysis technique used to determine the internal rotations and moments rotations of joints in statically indeterminate beams and frames by iteratively adjusting the moments among the joints of a structure until all joints are unbalanced. This is done by locking joints that aren't already fixed against rotation, balancing the joint, and then distributing the balancing moment among the members that meet at the joint.
+The <strong>Moment Distribution Method</strong> is a structural analysis technique used to determine the internal rotations and moments rotations of joints in statically indeterminate beams and frames by iteratively considered the moments among the joints of a structure until all joints are unbalanced. This is done by locking joints that aren't already fixed against rotation, balancing the joint, and then distributing the balancing moment among the members that meet at the joint.
 
 #### Assumptions
 We shall restrict our selves to beams and frames made up of prismatic members only. Analysis is restricted to plane frames and beams only.
 
 #### Sign convection 
-Anti clockwise moment / rotation +ve
+Anti clockwise moment / rotation +ve <br>
 Clockwise moment / rotation -ve
 
 #### 1. Static Indeterminacy
@@ -16,14 +16,15 @@ A structure is statically indeterminate if the number of unknown forces (reactio
 Member stiffness is the end moment required to produce a unit rotation at the near end while the far-end condition is maintained as specified. For a prismatic member of length L and flexural rigidity EI, the standard rotational stiffness values are:
 
 ##### Far end fixed: K = 4EI/L.
-
 ##### Far end hinged (zero moment at the far end): K = 3EI/L.
+##### At symetry: K = 2EI/L.
+##### At anti-symetry: K = 6EI/L.
 
-The modified stiffness approach means that the stiffness used in the distribution-factor calculation is adjusted to reflect the rotational restraint represented by the adopted idealisation of the far end. For example, where the experimental procedure idealises a member’s far end as hinged (or as a point of contraflexure), its near-end stiffness is taken as 3EI/L rather than 4EI/L. This is a stiffness modification; it is not an arbitrary reduction factor.
+The modified stiffness approach means that the stiffness used in the distribution-factor calculation is adjusted to reflect actual rotational restraint of the far end. For example, where the experimental procedure idealises a member’s far end as hinged (or as a point of contraflexure), its near-end stiffness is taken as 3EI/L rather than 4EI/L. This is a stiffness modification; it is not an arbitrary reduction factor.
 
-Important: a non-sway frame does not, by itself, make every column a 3EI/L member. If a column’s far end is actually fixed and that restraint is retained in the model, use 4EI/L. Use 3EI/L only for a member whose far-end moment is released or is deliberately idealised as zero in the experiment. The exact member-by-member stiffness assignment must therefore match the rig, support conditions and the experiment’s stated modelling assumption.
+Important: a non-sway frame does not, by itself, make every column a 3EI/L member. If a column’s far end is actually fixed and is retained in the model, use 4EI/L. Use 3EI/L only for a member whose far-end moment is released or is deliberately idealised as zero in the experiment. The exact member-by-member stiffness assignment must therefore match the support conditions and the experiment’s stated modelling assumption.
 
-If a member has a different far-end restraint, use the stiffness appropriate to that restraint or derive it from the member-end moment-rotation relationship. Where all members have the same E and I, these common factors may cancel in distribution-factor ratios, but the member lengths and end conditions still matter.
+If a member has a different far-end restraint, use the stiffness appropriate to that restraint or derive it from the member-end moment-rotation relationship. Where all members have the same E and I, these common factors may cancel in distribution-factor ratios, but the member lengths and end conditions still matter. For conditions other than far end hinged such symetry and anti-symetry, the modified stiffness values are dipicted as shown in figure below.
 
 
 <p align="center">
@@ -39,23 +40,29 @@ When a beam or frame member is subjected to external loads and the ends of the m
   <img src="images/FEM-Frame.png" width="450" alt="FEM Frame">
 </p>
 
-Where (FEM<sub>AB</sub>) is the moment at end A of member AB, and FEM<sub>BA</sub> is the moment at end B.
+where FEM<sub>AB</sub> is the moment at end A of member AB, and FEM<sub>BA</sub> is the moment at end B.
 
 #### 4. Distribution Factor (DF)
 At each joint, the total moment to be distributed is shared among the connected members based on their relative stiffnesses. This ratio is known as the distribution factor. It ensures that stiffer members carry a larger share of the moment. The distribution factor for a member connected at a joint is calculated as
 
 DF = K <sub>member</sub> / ΣK <sub>all members at the joint</sub>
 
-Where K<sub>member</sub> is the stiffness of the individual member, and the denominator is the sum of stiffnesses of all members connected to the joint.
+where K<sub>member</sub> is the stiffness of the individual member, and the denominator is the sum of stiffnesses of all members connected to the joint.
 
 
-2.5 Fixed-end moments
+Fixed-end moments
 
 Fixed-end moments (FEMs) are the end moments developed when a member is subjected to loading while both ends are prevented from rotating. They form the initial member-end moments before joint balancing. Common cases include:
-
-
-The algebraic signs depend on the adopted member-end convention. The expressions in the table give magnitudes only. For this experiment, take anticlockwise moment/rotation as positive if that is the convention used in the apparatus sheet, and assign the signs of every FEM consistently from the member-end directions. Do not combine a clockwise-positive FEM table with an anticlockwise-positive distribution table.
+The algebraic signs depend on the adopted member-end convention. For this experiment, take anticlockwise moment/rotation as positive
 
 ### 5. Carry-Over Factor (COF)
-When a moment is applied at one end of a member, part of this moment is transferred, or "carried over," to the other end of the member. This is known as the carry-over factor.
-The carry-over factor for most beams is 0.5, meaning that if a moment is applied at one end of a member, a moment of 0.5Mwill be carried over to the other end.
+When a moment is applied at one end of a structural member, a portion of this moment is induced at the other end, depending on the end restraints and deformation conditions of the member. The ratio of the moment induced at the far end to the moment applied at the near end is known as the Carry-Over Factor (COF).
+
+For a prismatic member with constant flexural rigidity (EI), the carry-over factor under different end conditions is as follows:
+
+- **Far end fixed (conventional stiffness):** +0.5
+- **Far end hinged (modified stiffness):** 0
+- **Anti-symmetric deformation condition:** +1
+- **Symmetric deformation condition:** −1
+
+The carry-over factors for symmetric and anti-symmetric deformation conditions are applicable when the corresponding modified stiffness coefficients are adopted in the moment distribution method.
