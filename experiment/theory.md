@@ -19,8 +19,6 @@ Member stiffness is the end moment required to produce a unit rotation at the ne
 
 ##### Far end hinged (zero moment at the far end): K = 3EI/L.
 
-##### Far end fixed: K = 4EI/L.
-
 The modified stiffness approach means that the stiffness used in the distribution-factor calculation is adjusted to reflect actual rotational restraint of the far end. For example, where the experimental procedure idealises a member’s far end as hinged (or as a point of contraflexure), its near-end stiffness is taken as 3EI/L rather than 4EI/L. This is a stiffness modification; it is not an arbitrary reduction factor.
 
 Important: a non-sway frame does not, by itself, make every column a 3EI/L member. If a column’s far end is actually fixed and is retained in the model, use 4EI/L. Use 3EI/L only for a member whose far-end moment is released or is deliberately idealised as zero in the experiment. The exact member-by-member stiffness assignment must therefore match the support conditions and the experiment’s stated modelling assumption.
