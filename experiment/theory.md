@@ -16,8 +16,9 @@ A structure is statically indeterminate if the number of unknown forces (reactio
 Member stiffness is the end moment required to produce a unit rotation at the near end while the far-end condition is maintained as specified. For a prismatic member of length L and flexural rigidity EI, the standard rotational stiffness values are:
 
 ##### Far end fixed: K = 4EI/L.
-
 ##### Far end hinged (zero moment at the far end): K = 3EI/L.
+##### At symetry: K = 2EI/L.
+##### At anti-symetry: K = 6EI/L.
 
 The modified stiffness approach means that the stiffness used in the distribution-factor calculation is adjusted to reflect actual rotational restraint of the far end. For example, where the experimental procedure idealises a member’s far end as hinged (or as a point of contraflexure), its near-end stiffness is taken as 3EI/L rather than 4EI/L. This is a stiffness modification; it is not an arbitrary reduction factor.
 
