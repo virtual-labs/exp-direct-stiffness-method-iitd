@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+  <title id="title">Whole-frame bending moment diagram</title>
+  <desc id="desc">Whole-frame sagging-positive bending moment diagram. Beam end moments are minus 20.32 kilonewton metres, maximum sagging is plus 19.68 at midspan, contraflexure points at 0.60 and 3.40 metres. Column diagram is linear with zero at one-third height from each base.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#a7462e"/></marker></defs>
+  <rect width="1100" height="650" fill="#fff"/>
+  <text x="50" y="48" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#20383a">WHOLE-FRAME BENDING MOMENT DIAGRAM</text>
+  <text x="50" y="76" font-family="Arial,sans-serif" font-size="15" fill="#516466">Sagging-positive section moments · end-action convention remains anticlockwise-positive</text>
+  <g fill="none" stroke="#344f52" stroke-width="9" stroke-linecap="square"><path d="M280 515V190H820V515"/></g>
+  <g stroke="#718684" stroke-width="2"><path d="M246 520h68m-59 8h50m-41 8h32M786 520h68m-59 8h50m-41 8h32"/></g>
+  <g font-family="Arial,sans-serif" font-weight="700" fill="#263c3e"><text x="258" y="557" font-size="18">A</text><text x="258" y="174" font-size="18">B</text><text x="830" y="174" font-size="18">C</text><text x="830" y="557" font-size="18">D</text></g>
+  <g fill="none" stroke="#a5b2b0" stroke-width="2" stroke-dasharray="7 6"><path d="M280 190H820M280 515V190M820 190V515"/></g>
+  <path d="M280 245Q550 29 820 245Z" fill="#e7a17e" fill-opacity=".32" stroke="#a7462e" stroke-width="5"/>
+  <g fill="none" stroke="#a7462e" stroke-width="5"><path d="M330 515 180 190"/><path d="M920 190 770 515"/></g>
+  <g font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#a7462e"><text x="276" y="264" text-anchor="end">−20.32</text><text x="550" y="124" text-anchor="middle">+19.68 kN·m</text><text x="270" y="492" text-anchor="end">+10.16 kN·m</text><text x="170" y="214" text-anchor="end">−20.32</text><text x="930" y="214">+20.32</text><text x="830" y="492">−10.16 kN·m</text></g>
+  <circle cx="358" cy="190" r="6" fill="#fff" stroke="#a7462e" stroke-width="4"/><circle cx="742" cy="190" r="6" fill="#fff" stroke="#a7462e" stroke-width="4"/>
+  <g font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#263c3e"><text x="358" y="218" text-anchor="middle">0.60 m</text><text x="742" y="218" text-anchor="middle">3.40 m</text><text x="273" y="407" text-anchor="end">M = 0</text><text x="827" y="407">M = 0</text></g>
+  <g stroke="#11776d" stroke-width="4"><path d="M280 400v14M820 400v14"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#516466"><text x="280" y="585" text-anchor="middle">0</text><text x="415" y="585" text-anchor="middle">1</text><text x="550" y="585" text-anchor="middle">2</text><text x="685" y="585" text-anchor="middle">3</text><text x="820" y="585" text-anchor="middle">4 m</text></g>
+  <path d="M280 570H820" stroke="#718684" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="550" y="606" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#263c3e">Beam: M(x) = −20.32 + 40x − 10x² kN·m · contraflexure at x = 0.60 m and 3.40 m</text>
+  <text x="550" y="629" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#263c3e">Columns: linear moment variation · zero moment at h/3 = 1.67 m above each base</text>
+</svg>

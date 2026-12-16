@@ -29,7 +29,7 @@
       "answers": {
         "a": "It is ignored",
         "b": "It is applied to adjacent join",
-        "c": "It is distributed among the members connected to the joint",
+        "c": "It is distributed among the members connected to the joint in proportion to there stiffness",
         "d": "It is removed by changing loads"
       },
       
@@ -37,7 +37,7 @@
       "difficulty": "beginner"
     },
     {
-      "question": "In the experiment's sign convention, which rotation or moment is positive?",
+      "question": "In the experiment's sign convention, which rotation or moment is negative?",
       "answers": {
         "a": "Clockwise",
         "b": "Anticlockwise",
@@ -45,11 +45,11 @@
         "d": "Toward the left support"
       },
       
-      "correctAnswer": "a",
+      "correctAnswer": "b",
       "difficulty": "beginner"
     },
     {
-      "question": " For a prismatic member with both ends fixed, what is its rotational stiffness at one end?",
+      "question": " For a prismatic member with far end hinged, what is its rotational stiffness at one end?",
       "answers": {
         "a": "EI/L",
         "b": "3EI/L",
@@ -57,7 +57,7 @@
         "d": "12EI/L"
       },
       
-      "correctAnswer": "c",
+      "correctAnswer": "b",
       "difficulty": "advance"
     }
   ]
