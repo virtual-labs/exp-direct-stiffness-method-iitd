@@ -6,7 +6,7 @@ The <strong>Moment Distribution Method</strong> is a structural analysis techniq
 We shall restrict our selves to beams and frames made up of prismatic members only. Analysis is restricted to plane frames and beams only.
 
 #### Sign convection 
-Anti clockwise moment / rotation +ve
+Anti clockwise moment / rotation +ve <br>
 Clockwise moment / rotation -ve
 
 #### 1. Static Indeterminacy
